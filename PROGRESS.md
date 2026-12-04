@@ -9,11 +9,11 @@ issue #11 and its release PR. GitHub is the authority for final merge/tag status
 
 ## Completed PRs
 
-- [#2](https://github.com/judie-paul/labellint/pull/2): repository standards.
-- [#4](https://github.com/judie-paul/labellint/pull/4): Python foundation and CI.
-- [#6](https://github.com/judie-paul/labellint/pull/6): local CSV/JSONL ingestion.
-- [#8](https://github.com/judie-paul/labellint/pull/8): complete offline audit pipeline.
-- [#10](https://github.com/judie-paul/labellint/pull/10): review application and containers.
+- [#2](https://github.com/quantamsage/labellint/pull/2): repository standards.
+- [#4](https://github.com/quantamsage/labellint/pull/4): Python foundation and CI.
+- [#6](https://github.com/quantamsage/labellint/pull/6): local CSV/JSONL ingestion.
+- [#8](https://github.com/quantamsage/labellint/pull/8): complete offline audit pipeline.
+- [#10](https://github.com/quantamsage/labellint/pull/10): review application and containers.
 
 ## Verification
 
@@ -33,8 +33,8 @@ issue #11 and its release PR. GitHub is the authority for final merge/tag status
 
 ## Releases and workflow
 
-- Repository: https://github.com/judie-paul/labellint
-- v0.1.0: https://github.com/judie-paul/labellint/releases/tag/v0.1.0
+- Repository: https://github.com/quantamsage/labellint
+- v0.1.0: https://github.com/quantamsage/labellint/releases/tag/v0.1.0
 - v1.0.0 is published from the final merged release PR, with wheel/sdist assets.
 - Main requires PRs, both Python checks, browser/dashboard checks, container checks
   and resolved conversations. Force pushes and deletion are blocked for administrators too.
