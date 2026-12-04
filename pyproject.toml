@@ -13,7 +13,11 @@ dependencies = [
   "numpy>=1.26,<2.3", "pydantic>=2.8", "pydantic-settings>=2.4",
   "typer>=0.12", "PyYAML>=6", "scikit-learn>=1.5", "scipy>=1.13",
   "pandas>=2.2", "krippendorff>=0.8", "fastapi>=0.115", "uvicorn>=0.30",
-  "python-multipart>=0.0.18", "openai>=1.50", "anthropic>=0.40"
+  "python-multipart>=0.0.18", "openai>=1.50", "anthropic>=0.40",
+  # opentelemetry-api 1.46.0 changed get_logger(); FastAPI 0.165.1's request
+  # telemetry still calls the old signature and every API request raises
+  # TypeError. Remove this cap once FastAPI supports 1.46.
+  "opentelemetry-api<1.46"
 ]
 
 [project.scripts]
