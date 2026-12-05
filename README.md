@@ -1,6 +1,6 @@
 # LabelLint
 
-[![Quality checks](https://github.com/judie-paul/labellint/actions/workflows/ci.yml/badge.svg)](https://github.com/judie-paul/labellint/actions/workflows/ci.yml)
+[![Quality checks](https://github.com/quantamsage/labellint/actions/workflows/ci.yml/badge.svg)](https://github.com/quantamsage/labellint/actions/workflows/ci.yml)
 
 An offline-first annotation quality audit pipeline with a local review dashboard.
 It flags repeated rationales, rating/rationale contradictions, unusual completion
@@ -15,9 +15,9 @@ Results below are a software demonstration, not a real-world accuracy claim.
 **v1.0.0 is released.** The CLI, audit pipeline, API, review dashboard and Docker
 deployment are implemented and verified.
 
-- [Download v1.0.0](https://github.com/judie-paul/labellint/releases/tag/v1.0.0): Python wheel and source archive.
-- [Release history](https://github.com/judie-paul/labellint/releases) and [changelog](CHANGELOG.md).
-- [CI results](https://github.com/judie-paul/labellint/actions/workflows/ci.yml): Python 3.11/3.12, browser tests and containers.
+- [Download v1.0.0](https://github.com/quantamsage/labellint/releases/tag/v1.0.0): Python wheel and source archive.
+- [Release history](https://github.com/quantamsage/labellint/releases) and [changelog](CHANGELOG.md).
+- [CI results](https://github.com/quantamsage/labellint/actions/workflows/ci.yml): Python 3.11/3.12, browser tests and containers.
 
 Release verification: **51 Python tests passed with 97.08% coverage**, plus four
 desktop/mobile browser scenarios. Wheel and source distributions passed metadata
@@ -40,7 +40,7 @@ checks. The pipeline also ran in a container with networking disabled.
 With Docker and Compose:
 
 ```sh
-git clone https://github.com/judie-paul/labellint.git
+git clone https://github.com/quantamsage/labellint.git
 cd labellint
 make docker-up
 ```

@@ -3,7 +3,7 @@
 ## Scope and working agreement
 
 Build an offline-first annotation quality auditing pipeline and local review app.
-Track milestones through issues and pull requests in judie-paul/labellint.
+Track milestones through issues and pull requests in quantamsage/labellint.
 Package publication and release tagging are gated on release readiness.
 Use focused changes, real measurements, mocked external integrations and reproducible runs.
 
